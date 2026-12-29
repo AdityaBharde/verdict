@@ -1,0 +1,24 @@
+# Binaries and build output
+/bin/
+/bin/*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.a
+*.o
+*.test
+*.out
+
+# Go workspace and coverage files
+go.work
+go.work.sum
+coverage.txt
+/.gocache/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
